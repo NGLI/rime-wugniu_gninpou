@@ -20,7 +20,7 @@
 
 ---
 name: wugniu_gninpou.phrase
-version: "2026.11.19"
+version: "2026.12.02"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -2221,7 +2221,12 @@ use_preset_vocabulary: true
 單贏
 能工智人
 專項附加扣除
-個人養老金
+個人養老金	kou gnin ian lau cin
+國補
+國家補貼	koq cia pu thiaq
+省補
+政府補貼
+大結果	dou ciq kou
 
 # 西北太平洋和南中國海熱帶氣旋命名表
 
