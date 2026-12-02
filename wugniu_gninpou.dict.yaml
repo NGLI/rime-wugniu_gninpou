@@ -18,7 +18,7 @@
 
 ---
 name: wugniu_gninpou
-version: "2026.10.16"
+version: "2026.12.02"
 sort: by_weight
 use_preset_vocabulary: true
 import_tables:
@@ -23595,6 +23595,7 @@ import_tables:
 雞罩	ci tsau	55
 雞爪風	ci tsau fon	55
 祭竈果	ci tsau kou	55
+嘰奏	ci tseu	55
 嚌奏	ci tseu	55
 𣥼出	ci tshyuq
 蟣仔	ci tsy	55
@@ -41479,6 +41480,7 @@ import_tables:
 順屁和尚	zyun phi ghou zaon
 純怕	zyun pho	55
 順邊	zyun pi	55
+神仙阿伯	zyun shi aq paq
 順手	zyun shieu
 順手鰙鰨	zyun shieu gnioq thaq	55
 順手骨接	zyun shieu kuaq ciq
